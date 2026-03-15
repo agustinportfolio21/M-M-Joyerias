@@ -248,7 +248,7 @@ document.addEventListener('DOMContentLoaded', function() {
 // ===== FUNCIÓN GLOBAL PARA WHATSAPP (fuera del DOMContentLoaded para que sea accesible globalmente) =====
 window.comprarPorWhatsApp = function(id, nombre, precio) {
     // Número de WhatsApp (reemplazar con el número real)
-    const numeroWhatsApp = '543865331586'; // <--- CAMBIAR POR TU NÚMERO
+    const numeroWhatsApp = '543865418043'; // <--- CAMBIAR POR TU NÚMERO
     
     // Crear mensaje personalizado
     const mensaje = `Hola! Me interesa comprar:%0A%0A` +

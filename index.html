@@ -89,16 +89,38 @@
         </div>
     </section>
 
-    <!-- FILTROS RAPIDOS (por categoría) -->
-    <div class="filters">
-        <button class="filter-btn active" data-category="all">Todos</button>
-        <button class="filter-btn" data-category="aros">Aros</button>
-        <button class="filter-btn" data-category="collares">Collares</button>
-        <button class="filter-btn" data-category="anillos">Anillos</button>
-        <button class="filter-btn" data-category="trabas">Trabas</button>
-        <button class="filter-btn" data-category="relojes">Relojes</button>
-        <button class="filter-btn" data-category="anteojos">Anteojos</button>
-        <button class="filter-btn" data-category="otros">Otros</button>
+    <!-- FILTROS MEJORADOS (por categoría y color) -->
+    <div class="filters-container">
+        <div class="filters">
+            <button class="filter-btn active" data-category="all">Todos</button>
+            <button class="filter-btn" data-category="aros">Aros</button>
+            <button class="filter-btn" data-category="collares">Collares</button>
+            <button class="filter-btn" data-category="anillos">Anillos</button>
+            <button class="filter-btn" data-category="trabas">Trabas</button>
+            <button class="filter-btn" data-category="relojes">Relojes</button>
+            <button class="filter-btn" data-category="anteojos">Anteojos</button>
+            <button class="filter-btn" data-category="otros">Otros</button>
+        </div>
+        
+        <!-- NUEVO: Filtro por color/metal -->
+        <div class="color-filters">
+            <span class="color-filter-label">Filtrar por metal:</span>
+            <div class="color-buttons">
+                <button class="color-btn active" data-color="all">Todos</button>
+                <button class="color-btn" data-color="dorado">
+                    <span class="color-dot dorado"></span> Dorado
+                </button>
+                <button class="color-btn" data-color="plateado">
+                    <span class="color-dot plateado"></span> Plateado
+                </button>
+                <button class="color-btn" data-color="rosado">
+                    <span class="color-dot rosado"></span> Oro Rosado
+                </button>
+                <button class="color-btn" data-color="dos-tonos">
+                    <span class="color-dot dos-tonos"></span> Dos tonos
+                </button>
+            </div>
+        </div>
     </div>
 
     <!-- PRODUCTOS GRID -->
@@ -111,7 +133,7 @@
     <!-- Mensaje si no hay resultados -->
     <div id="noResults" class="no-results">
         <i class="fas fa-gem"></i>
-        <p>No encontramos ninguna joya con ese nombre o ID</p>
+        <p>No encontramos ninguna joya con esos criterios</p>
     </div>
 
     <!-- FOOTER -->
